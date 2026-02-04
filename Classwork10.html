@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+const jsonText = `{
+  "name": "Aasif",
+  "email": "aasif@example.com",
+  "message": "Hello, this is a test message."
+}`;
+
+const showMessage = () => {
+  try {
+    const userObj = JSON.parse(jsonText);
+    console.log(`Message received from ${userObj.name}`);
+  } catch (error) {
+    console.error("Error: Invalid JSON data");
+  }
+};
+
+showMessage();
+
+    </script>
+
+</body>
+</html>

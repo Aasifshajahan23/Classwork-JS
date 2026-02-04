@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+
+class Book{
+    constructor(title, author, price){
+        this.title = title;
+        this.author = author;
+        this.price;
+    }
+
+    getTitle(){
+        return this.title;
+    }
+
+    getAuthor(){
+        return this.author;
+    }
+    setPrice(newPrice){
+        if (typeof newPrice === "number" && newPrice > 0){
+            this.price = newPrice;
+        }else{
+            console.log("Invalid price. Must be a number greater than 0.")
+        }
+    }
+
+    getDetails(){
+        return`Title: ${this.title}, Author: ${this.author}, Price: ${this.price}`;
+    }
+}
+const book1 =new Book("The Great Gatsby","F. Scott Fitzgerald",300);
+
+book1.setPrice(-50);
+book1.setPrice("abc");
+
+book1.setPrice(450);
+
+console.log(book1.getDetails());
+
+</script>
+
+
+</body>
+</html>

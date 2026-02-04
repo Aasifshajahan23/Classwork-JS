@@ -1,0 +1,45 @@
+3<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+
+    const students = [
+  { name: "Aasif", score: 72 },
+  { name: "Bibin", score: 34 },
+  { name: "Lekshmi", score: 88 },
+  { name: "Ardra", score: 91 },
+  { name: "Abdhulla", score: 59 }
+];
+
+const allNames = students.map(student => student.name);
+console.log("All Student Names:", allNames);
+
+const above60 = students.filter(student => student.score > 60).map(student => student.name);
+console.log("Students scoring above 60:", above60);
+
+
+const totalScore = students.reduce((sum, student) => sum + student.score, 0);
+console.log("Total Score:", totalScore);
+
+const allPassed = students.every(student => student.score > 35);
+console.log("Did all students pass?", allPassed);
+
+const oneAbove90 = students.some(student => student.score > 90);
+console.log("At least one scored above 90?", oneAbove90);
+
+const sortedStudents = [...students].sort((a, b) => b.score - a.score);
+console.log("Students sorted by score (desc):");
+sortedStudents.forEach(student => console.log(`${student.name}: ${student.score}`));
+
+
+
+</script>
+
+</body>
+</html>

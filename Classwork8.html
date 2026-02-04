@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        for (let i = 1; i <= 5; i++) {
+let code = parseInt(prompt(`Purchase ${i}: Enter product code (1=Apple, 2=Banana, 3=Mango)`));
+  let quantity = parseInt(prompt(`Purchase ${i}: Enter quantity`));
+  if (code < 1 || code > 3 || isNaN(code) || isNaN(quantity)) {
+    alert("Invalid product code or quantity. Skipping this purchase.");
+    continue;
+  }
+
+  let productName = "";
+  let pricePerItem = 0;
+
+switch (code) {
+    case 1:
+      productName = "Apple";
+      pricePerItem = 30;
+      break;
+    case 2:
+      productName = "Banana";
+      pricePerItem = 10;
+      break;
+    case 3:
+      productName = "Mango";
+      pricePerItem = 50;
+      break;
+    default:
+      continue;
+  }
+let total = pricePerItem * quantity;
+alert(`${productName} x ${quantity} = ₹${total}`);
+if (total > 100) {
+    alert("High purchase");
+  } else {
+    alert("Normal purchase");
+  }
+}
+
+
+    </script>
+</body>
+</html>

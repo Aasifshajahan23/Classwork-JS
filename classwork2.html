@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books</title>
+</head>
+<body>
+    <h1>Books and its authers</h1>
+<script>
+
+
+const book = {
+  title: "The Year of Magical Thinking",
+  author: "Joan Didion",
+  year: 2005
+,
+  
+
+  getSummary: function() {
+    return `The book '${this.title}' was written by ${this.author} in ${this.year}.`;
+  }
+};
+
+
+function printBookSummary(bookObj) {
+  console.log(bookObj.getSummary());
+}
+
+
+printBookSummary(book);
+</script>
+
+</body>
+</html>
